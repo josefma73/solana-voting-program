@@ -1,7 +1,7 @@
 describe("Sistema de Votación", () => {
   it("¡Crea una votación y registra un voto!", async () => {
     // Definimos el título de la encuesta
-    const titulo = "Votacion Certificacion 2026";
+    const titulo = "Votacion 2026.";
     
     // Derivamos la dirección PDA (Program Derived Address)
     const [votacionPda] = web3.PublicKey.findProgramAddressSync(

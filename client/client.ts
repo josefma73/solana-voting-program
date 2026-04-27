@@ -2,7 +2,7 @@
 import { PublicKey } from "@solana/web3.js";
 
 ////////////////// Constantes ////////////////////
-const TITULO_ENCUESTA = "Votacion Certificacion 2026";
+const TITULO_ENCUESTA = "Votacion 2026.";
 const owner = pg.wallet.publicKey;
 
 //////////////////// Logs base ////////////////////
